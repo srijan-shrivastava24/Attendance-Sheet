@@ -107,11 +107,6 @@ Toggle the moon/sun icon in the navigation bar to switch themes.
 
 ---
 
-## 📊 Stats Highlighted
-
-- **1,000+** Students Registered
-- **650+** Teachers Registered
-
 ---
 
 ## 🤝 Contributing
